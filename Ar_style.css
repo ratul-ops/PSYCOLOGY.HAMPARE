@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+form {
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  width: 90%;
+  max-width: 400px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 5px;
+  border: none;
+  box-sizing: border-box;
+}
+
+button {
+  width: 70%;
+  padding: 6px;
+  margin: 4px auto;
+  background: #ff9800;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-size: 13px;
+  display: block;
+}
+
+button.correct {
+  background: green !important;
+  color: white !important;
+}
+button:disabled {
+  pointer-events: none;
+  opacity: 1 !important;
+}
+
+button.wrong {
+  background: red !important;
+  color: white !important;
+}
+
+button.next {
+  background: #0072ff;
+  margin-top: 8px;
+}
+
+/* 👉 disable হলেও রঙ থাকবে */
+button.correct:disabled {
+  background: green !important;
+  color: white !important;
+  opacity: 1 !important;
+}
+
+button.wrong:disabled {
+  background: red !important;
+  color: white !important;
+  opacity: 1 !important;
+}
+
+#status {
+  margin: 15px 0;
+  font-size: 15px;
+  font-weight: bold;
+}
